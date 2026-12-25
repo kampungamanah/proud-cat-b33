@@ -29,3 +29,5 @@ python3 main.py
 signature and IHDR dimensions (exactly 1024 × 1024, at most 1 MiB),
 copies `artwork.png` to `/output/artwork.png`, checks the copy is
 byte-identical, and prints the dimensions and byte size.
+
+Verification: `python3 main.py` (any cwd) validates chunk CRCs, 1024x1024 size and 1 MiB cap, then SHA-256-verifies the `/output/artwork.png` and `/output/entry.png` copies.
